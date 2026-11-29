@@ -1,0 +1,43 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #e8fdff;
+}
+
+nav {
+    background: #7bd928;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #d6f9fe;
+}
+
+.page {
+    text-align: center;
+    background: white;
+    max-width: 600px;
+    margin: 60px auto;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px #00000020;
+}
+
+.page h1 {
+    color: #28d95d;
+}
+
+.page p {
+    color: #374e51;
+    font-size: 18px;
+}
