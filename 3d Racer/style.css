@@ -34,6 +34,8 @@ canvas {
     right: 35px;
     display: flex;
     justify-content: space-between;
+    align-items: center;
+    gap: 16px;
     font-size: 1.3rem;
     font-weight: 700;
     letter-spacing: 3px;
@@ -41,6 +43,20 @@ canvas {
     text-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
     pointer-events: none;
     z-index: 10;
+}
+
+.powerup-status {
+    display: flex;
+    gap: 12px;
+    font-size: 0.9rem;
+    letter-spacing: 2px;
+}
+
+.status-pill {
+    border: 1px solid #ffffff;
+    padding: 6px 12px;
+    background: rgba(255, 255, 255, 0.08);
+    box-shadow: 0 0 12px rgba(255, 255, 255, 0.25);
 }
 
 .speed-box {

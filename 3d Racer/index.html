@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>VOID // Monochrome Space Dodger</title>
     <link rel="stylesheet" href="style.css">
-    <link href="https://googleapis.com" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
 </head>
 <body>
 
@@ -13,6 +13,10 @@
         <!-- HUD Overlay -->
         <div class="hud">
             <div class="score-box">SCORE: <span id="score">0</span></div>
+            <div class="powerup-status">
+                <span id="shield-status" class="status-pill hidden">SHIELD: <span id="shield-timer">6.0</span>s</span>
+                <span id="laser-status" class="status-pill hidden">LASER: <span id="laser-timer">7.0</span>s</span>
+            </div>
             <div class="speed-box">WARP: <span id="speed-display">1.0</span>x</div>
         </div>
 
@@ -22,7 +26,9 @@
         <!-- Start / Game Over Screen -->
         <div id="overlay" class="overlay">
             <h1 id="overlay-title">VOID RUNNER</h1>
-            <p id="overlay-subtitle">Use <strong>Left / Right Arrows</strong> or <strong>A / D</strong> to dodge</p>
+            <p id="overlay-subtitle">
+                <strong>A / D</strong> or <strong>Arrows</strong> to move &bull; <strong>Space / W / Up</strong> to shoot lasers
+            </p>
             <p id="final-score" class="hidden">Final Score: 0</p>
             <button id="start-btn">LAUNCH</button>
         </div>
